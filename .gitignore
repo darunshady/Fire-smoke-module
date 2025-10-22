@@ -1,0 +1,42 @@
+# Dataset folders
+train/
+valid/
+test/
+*.cache
+
+# Model weights and training outputs
+yolo_runs/
+*.pt
+*.onnx
+*.torchscript
+weights/
+
+# Large dataset archives
+*.zip
+*.tar.gz
+*.v1i.yolov8/
+fire-large-dataset.yolov8/
+actualfire-smoke.v1i.yolov8/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+yolo-venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

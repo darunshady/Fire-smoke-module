@@ -1,0 +1,12 @@
+train: "d:/Eit cv/train/images"
+val: "d:/Eit cv/valid/images"
+
+nc: 2
+names: ['fire', 'smoke']
+
+roboflow:
+  workspace: opencv-eit
+  project: fire-smoke-merged
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/opencv-eit/fire-smoke-merged/dataset/2
